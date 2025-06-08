@@ -10,6 +10,12 @@ set shiftwidth=4
 set tabstop=4
 set expandtab
 set backspace=eol,start
+let g:ycm_max_diagnostics_to_display = 40
+
+" Disable various indentation magic when typing commit messages. The reason I
+" want this, is because when I end a newline with a comma, I don't want the
+" next line to be indented.
+autocmd FileType gitcommit setlocal noautoindent nocindent nosmartindent
 
 " Custom swap file location. Note that vim does not create this directory for
 " us, and it needs to already exist.
@@ -50,4 +56,3 @@ so ~/.vim/plugins.vim
 
 so ~/.vim/config/tabs.vim
 so ~/.vim/config/keybindings.vim
-
