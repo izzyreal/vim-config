@@ -52,6 +52,9 @@ endif
 " Enable nice vimspector keyboard mappings
 let g:vimspector_enable_mappings = 'HUMAN'
 
+let g:ycm_use_clangd = 1
+let g:ycm_clangd_binary_path = '/usr/bin/clangd-20'
+
 so ~/.vim/plugins.vim
 
 so ~/.vim/config/tabs.vim
